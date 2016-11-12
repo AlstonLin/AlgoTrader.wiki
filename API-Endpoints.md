@@ -1,6 +1,6 @@
 ### POST /api/algorithmSimulation
 
-Example:
+Example Request:
 
 ```
 {
@@ -22,3 +22,7 @@ Example:
   "code": "AlgoTrader.stockUpdate = function(stock){stock.sell(1);stock.buy(1);};"
 }
 ```
+
+Example Response:
+
+TODO: Utkarsh Finish This
