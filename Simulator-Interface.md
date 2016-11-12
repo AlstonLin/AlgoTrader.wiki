@@ -13,6 +13,7 @@ This is the object representing the state of the trading portfolio. It has the f
 - currentCash: The cash on hand
 - stocksMap: A map of all the stocks, with the Ticker symbol as the key and Stock object as the value
 - time: The current time + date
+- trainingOnly: If the algorithm is not able to trade yet, and only currently training
 
 ### Stock
 
