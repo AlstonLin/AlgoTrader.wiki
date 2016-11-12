@@ -11,7 +11,8 @@ AlgoTrader.stockUpdate = function(stock){
 This is the object representing the state of the trading portfolio. It has the following attributes
 
 - currentCash: The cash on hand
-- stocks: A list of all the possible Stock objects that are in the market
+- stocksMap: A map of all the stocks, with the Ticker symbol as the key and Stock object as the value
+- time: The current time + date
 
 ### Stock
 
@@ -26,3 +27,11 @@ Attributes:
 - price: The price of the stock
 - dailyHigh: The daily high price of the stock
 - dailyLow: The daily low price of the stock
+- volume: The volume of stock traded the past hour
+- VWAP: Volume Weighted Average Price
+- TWAP: Time Weighted Average Price
+- trades: The number of trades in the past hour
+
+Methods:
+- buy(quantity): Buys the quantity specified of this stock (is you have sufficient cash)
+- sell(quantity): Sells the quantity specified of this stock (if you have enough stocks)
