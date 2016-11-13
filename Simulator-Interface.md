@@ -6,7 +6,7 @@ AlgoTrader.stockUpdate = function(stock){
 });
 ```
 
-### AlgoTrader
+### AlgoTrainer
 
 This is the object representing the state of the trading portfolio. It has the following attributes
 
