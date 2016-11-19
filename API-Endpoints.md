@@ -23,6 +23,3 @@ Example Request:
 }
 ```
 
-Example Response:
-
-TODO: Utkarsh Finish This
